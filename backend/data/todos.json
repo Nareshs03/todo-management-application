@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "title": "Complete React Todo Assignment",
+    "description": "Build the frontend with React Router, search, filters, and task details page.",
+    "completed": false,
+    "priority": "High",
+    "category": "College",
+    "tags": [
+      "react",
+      "frontend",
+      "assignment"
+    ],
+    "notes": "Finish before submission deadline.",
+    "dueDate": "2026-06-29",
+    "createdAt": "2026-06-28T17:58:09.503Z",
+    "updatedAt": "2026-06-28T18:05:23.697Z"
+  },
+  {
+    "id": 2,
+    "title": "Implement Express CRUD APIs",
+    "description": "Develop GET, POST, PUT, and DELETE APIs for todo management.",
+    "completed": false,
+    "priority": "High",
+    "category": "Backend",
+    "tags": [
+      "express",
+      "nodejs",
+      "api"
+    ],
+    "notes": "Verify all endpoints using Postman.",
+    "dueDate": "2026-07-01",
+    "createdAt": "2026-06-28T17:59:02.840Z",
+    "updatedAt": "2026-06-28T17:59:02.840Z"
+  },
+  {
+    "id": 3,
+    "title": "Prepare README Documentation",
+    "description": "Write project overview, installation steps, API documentation, and feature list.",
+    "completed": false,
+    "priority": "Medium",
+    "category": "Documentation",
+    "tags": [
+      "readme",
+      "markdown",
+      "docs"
+    ],
+    "notes": "Include screenshots of the application.",
+    "dueDate": "2026-07-05",
+    "createdAt": "2026-06-28T17:59:45.300Z",
+    "updatedAt": "2026-06-28T17:59:45.300Z"
+  },
+  {
+    "id": 4,
+    "title": "Buy Groceries",
+    "description": "Purchase milk, bread, fruits, eggs, and vegetables.",
+    "completed": true,
+    "priority": "Low",
+    "category": "Personal",
+    "tags": [
+      "shopping",
+      "home"
+    ],
+    "notes": "Visit supermarket after work.",
+    "dueDate": "2026-07-01",
+    "createdAt": "2026-06-28T18:00:38.810Z",
+    "updatedAt": "2026-06-28T18:05:33.745Z"
+  },
+  {
+    "id": 6,
+    "title": "Schedule Team Meeting",
+    "description": "Discuss project progress and assign pending work.",
+    "completed": false,
+    "priority": "High",
+    "category": "Work",
+    "tags": [
+      "meeting",
+      "planning"
+    ],
+    "notes": "Prepare agenda before the meeting.",
+    "dueDate": "2026-06-29",
+    "createdAt": "2026-06-28T18:01:53.081Z",
+    "updatedAt": "2026-06-28T18:01:53.081Z"
+  }
+]
